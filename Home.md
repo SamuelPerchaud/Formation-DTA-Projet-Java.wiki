@@ -2,7 +2,6 @@ Welcome to the Formation-DTA-Projet-Java wiki!
 
 **Principaux projet :**  
 pizzeria-parent : projet parent des projets suivant : 
-
      _pizzeria-console-objet-java8_ : 
 
      _pizzeria-dao_ : projet contenant les différents dao du projet 
